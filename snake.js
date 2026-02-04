@@ -1,11 +1,11 @@
 const canvas = document.getElementById('game');
 const ctx = canvas.getContext('2d');
 
-// 난이도별 속도 설정
+// 난이도별 속도 설정 (2024-06-04 개선)
 const difficultySpeeds = {
-    easy: 140,
-    normal: 90,
-    hard: 60
+    easy: 140,        // 유지
+    normal: 110,      // easy와 hard의 중간값으로 완화
+    hard: 90          // 기존 normal 수준으로 완화
 };
 let currentDifficulty = 'normal';
 let gameSpeed = difficultySpeeds[currentDifficulty];
