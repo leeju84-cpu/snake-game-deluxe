@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game Deluxe</title>
+    <style>
+        body {
+            display: flex; justify-content: center; align-items: center;
+            height: 100vh; margin: 0;
+            background: radial-gradient(ellipse at center, #232526 0%, #1c1c1c 100%);
+        }
+        #container {
+            background: rgba(30,30,30,0.9);
+            border-radius: 20px;
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+            padding: 30px 40px;
+            text-align: center;
+        }
+        h1 { color: #fff; margin-bottom: 10px; }
+        #ranking {
+            color: #ffe066;
+            margin: 10px 0 20px 0;
+            font-family: 'Consolas', monospace;
+            font-size: 1.1em;
+        }
+        #difficulty {
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+        #difficulty label {
+            color: #ffe066;
+            margin: 0 10px 0 0;
+        }
+        #difficulty select {
+            font-size: 1em;
+            padding: 2px 8px;
+            border-radius: 6px;
+            border: 1px solid #ffe066;
+            background: #232526;
+            color: #ffe066;
+        }
+        canvas {
+            background: linear-gradient(135deg, #232526 0%, #414345 100%);
+            border-radius: 15px;
+            box-shadow: 0 4px 16px #000a;
+            display: block;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h1>Snake Game Deluxe</h1>
+        <div id="difficulty">
+            <label for="difficulty-select">난이도:</label>
+            <select id="difficulty-select">
+                <option value="easy">Easy</option>
+                <option value="normal" selected>Normal</option>
+                <option value="hard">Hard</option>
+            </select>
+        </div>
+        <div id="ranking"></div>
+        <canvas id="game" width="600" height="600"></canvas>
+    </div>
+    <script src="snake.js"></script>
+</body>
+</html>
